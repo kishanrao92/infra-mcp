@@ -151,6 +151,9 @@ mcp-demo/
 2. Implement handler in `server.py`
 3. Test with client
 
+### Demo
+https://github.com/user-attachments/assets/e30a7a69-ff7a-46f1-a2ff-e75eff79334b
+
 ## License
 
 MIT License
