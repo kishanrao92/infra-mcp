@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: demo-fail
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: demo-fail
+  template:
+    metadata:
+      labels:
+        app: demo-fail
+    spec:
+      containers:
+      - name: app
+        image: alpine:3.19
+        command: ["sh","-c","echo starting checkout service; sleep 1; exit 1"]

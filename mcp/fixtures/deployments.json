@@ -1,0 +1,9 @@
+[
+  {
+    "ts": "2025-10-05T10:18:22Z",
+    "service": "checkout",
+    "version": "v95",
+    "author": "sara",
+    "notes": "lowered DB dial timeout to 1s"
+  }
+]

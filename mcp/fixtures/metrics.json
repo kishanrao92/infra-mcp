@@ -1,0 +1,9 @@
+{
+  "checkout": {
+    "errRateNow": 0.062,
+    "errRateBaseline": 0.024,
+    "deltaPct": 158,
+    "p95NowMs": 840,
+    "p95BaselineMs": 720
+  }
+}

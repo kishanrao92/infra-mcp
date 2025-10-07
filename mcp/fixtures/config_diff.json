@@ -1,0 +1,6 @@
+{
+  "checkout": {
+    "changed": ["db.timeout: 5s -> 1s"],
+    "risk": "high"
+  }
+}

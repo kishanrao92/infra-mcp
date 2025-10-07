@@ -1,0 +1,76 @@
+[
+  {
+    "name": "k8s.listProblemPods",
+    "description": "List problematic pods for triage",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "namespace": {"type": "string"},
+        "limit": {"type": "integer", "minimum": 1, "maximum": 200}
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "k8s.getPodDetails",
+    "description": "Get events, status and log tail for a pod",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "namespace": {"type": "string"},
+        "pod": {"type": "string"},
+        "logTailLines": {"type": "integer", "minimum": 10, "maximum": 1000}
+      },
+      "required": ["namespace", "pod"]
+    }
+  },
+  {
+    "name": "deployments.listRecentChanges",
+    "description": "Recent deployment changes (fixture-backed)",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "service": {"type": "string"},
+        "since": {"type": "string"},
+        "limit": {"type": "integer", "minimum": 1, "maximum": 50}
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "metrics.getErrors",
+    "description": "Error/latency deltas for a service (fixture-backed)",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "service": {"type": "string"},
+        "window": {"type": "string"},
+        "baseline": {"type": "string"}
+      },
+      "required": ["service"]
+    }
+  },
+  {
+    "name": "traces.sampleErrors",
+    "description": "Sample failing traces (fixture-backed)",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "service": {"type": "string"},
+        "limit": {"type": "integer", "minimum": 1, "maximum": 50}
+      },
+      "required": ["service"]
+    }
+  },
+  {
+    "name": "config.getDiff",
+    "description": "Config diff summary for a service (fixture-backed)",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "service": {"type": "string"}
+      },
+      "required": ["service"]
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "checkout": [
+    {
+      "route": "/place_order",
+      "status": 500,
+      "span": "db.query",
+      "err": "context deadline exceeded",
+      "traceId": "abc123"
+    }
+  ]
+}
